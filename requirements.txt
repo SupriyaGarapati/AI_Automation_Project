@@ -1,0 +1,6 @@
+google-adk
+google-genai
+selenium
+webdriver-manager
+pandas
+openpyxl
